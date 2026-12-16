@@ -1,0 +1,86 @@
+{
+  "repo": "cs2-skin-market-price-history-2013-2026",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "daily_prices.parquet",
+      "rows": 10675502,
+      "bytes": 191657275,
+      "columns": [
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "market_hash_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "canonical_family_key",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "date",
+          "type": "DATE"
+        },
+        {
+          "column": "price_median",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "price_mean",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "price_min",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "price_max",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "volume",
+          "type": "INTEGER"
+        },
+        {
+          "column": "currency",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source_point_count",
+          "type": "INTEGER"
+        },
+        {
+          "column": "variant_role",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "exterior",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "stattrak",
+          "type": "BOOLEAN"
+        },
+        {
+          "column": "souvenir",
+          "type": "BOOLEAN"
+        },
+        {
+          "column": "weapon",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "weapon_category",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "skin_family",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
